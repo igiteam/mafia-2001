@@ -16,9 +16,9 @@ Mafia is a 2002 action-adventure game set in a fictional American city of Lost H
 
 [![Mafia](https://raw.githubusercontent.com/igiteam/mafia-2001/refs/heads/master/Mafia-Classic-gog.jpg)](https://raw.githubusercontent.com/igiteam/mafia-2001/refs/heads/master/Mafia-Classic-gog.jpg)
 
-[![Mafia - First Person Mod](https://img.youtube.com/vi/Y_OletVr8mQ/maxresdefault.jpg)](https://ytembed.macosxjs.com/?WV9PbGV0VnI4bVE)
+[![The Godfather Blackhand Edition Wii](https://img.youtube.com/vi/u5CotgGnqMc/hqdefault.jpg)](https://ytembedxyz.netlify.app/?dTVDb3RnR25xTWM)
 
-[![The Godfather Blackhand Edition Wii](https://img.youtube.com/vi/u5CotgGnqMc/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?dTVDb3RnR25xTWM)
+[![Mafia - First Person Mod](https://img.youtube.com/vi/Y_OletVr8mQ/hqdefault.jpg)](https://ytembed.macosxjs.com/?WV9PbGV0VnI4bVE)
 
 
 ## WS11WineCX20.0.4 (MacOSX Big Sur 32bit)
